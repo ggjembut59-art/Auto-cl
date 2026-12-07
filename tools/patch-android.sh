@@ -106,7 +106,8 @@ if 'ClickService' not in s:
            '        </service>\n'
            '    </application>')
     s = s.replace('</application>', svc, 1)
-    open(p, 'w', encoding='utf-8').write(s)
+s = s.replace('@style/AppTheme.NoActionBarLaunch', '@android:style/Theme.DeviceDefault.NoActionBar')
+open(p, 'w', encoding='utf-8').write(s)
 
 q = 'android/app/src/main/res/values/strings.xml'
 t = open(q, encoding='utf-8').read()
