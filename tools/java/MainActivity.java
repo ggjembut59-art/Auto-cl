@@ -177,8 +177,10 @@ public class MainActivity extends Activity {
 
         ScrollView sv = new ScrollView(this);
         sv.setFillViewport(true);
+        sv.setBackgroundColor(Ui.BG);
         root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
+        root.setBackgroundColor(Ui.BG);
         root.setPadding(dp(18), dp(20), dp(18), dp(28));
         sv.addView(root, new ViewGroup.LayoutParams(MATCH, WRAP));
 
@@ -308,4 +310,4 @@ public class MainActivity extends Activity {
         panelBtn.setBackground(shown ? Ui.box(this, 0x1AFFFFFF, 14, Ui.LINE) : Ui.grad(this, 14));
         targetText.setText(countTargets() + " target tersimpan");
     }
-  }
+}
