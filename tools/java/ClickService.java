@@ -488,4 +488,4 @@ public class ClickService extends AccessibilityService {
             h.postDelayed(() -> tick(t), wait);
         }
     }
-          }
+    }
